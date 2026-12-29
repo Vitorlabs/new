@@ -1,0 +1,101 @@
+body {
+    background-color: rgb(214, 214, 214);
+    font-family: arial;
+    margin: 0;
+}
+
+header {
+    background-color: black;
+    text-align: center;
+    padding: 8px;
+}
+
+header h1 {
+    color: white;
+    margin: 0;
+    font-family: georgia;
+    font-size: clamp(1.3rem, 4vw, 1.3rem);
+}
+
+.hero {
+    border: 2px solid black;
+    max-width: 565px;
+    padding: 10px;
+    border-radius: 5px;
+    margin: auto;
+    margin-top: 15px;
+}
+
+#campo {
+    width: 88%;
+    min-width: 215px;
+    border: 1px solid black;
+    border-radius: 3px;
+    margin-top: 0;
+    padding: 6px;
+}
+
+#adicionar {
+    width: 15%;
+    min-width: 75px;
+    padding: 6px;
+    background-color: rgb(0, 92, 230);
+    color: white;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    transition: 0.8s;
+}
+
+#adicionar:hover {
+    transform: scale(1.03);
+
+}
+
+.hero1{
+    display: flex;
+    margin: auto;
+    gap: 3px;
+}
+
+.hero h2{
+    font-size: clamp(1.2rem, 4vw, 1.2rem);
+    margin-bottom: 15;
+    margin-top: 0;
+}
+
+.btn-remover{
+    background-color: rgba(177, 1, 1, 0.932);
+    color: rgb(226, 200, 200);
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+#lista li{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+#lista{
+    padding-left: 10px;
+}
+
+@media (max-width: 330px) {
+    .hero1 {
+        flex-direction: column;
+    }
+
+    #adicionar {
+        margin: auto;
+        width: 50%;
+        min-width: 110px;
+        margin-top: 6px;
+    }
+
+    #campo{
+        margin: auto;
+    }
+}
